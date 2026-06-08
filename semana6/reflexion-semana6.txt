@@ -1,0 +1,19 @@
+Reflexión de la Semana 6
+=========================
+
+Es muy importante que las plataformas tecnológicas puedan recibir reportes o información
+enviada por los ciudadanos de forma estructurada porque permite que los datos lleguen de
+manera ordenada, clara y sin ambigüedad. Cuando un ciudadano reporta una incidencia usando
+un formato JSON, el sistema puede procesar automáticamente los campos recibidos, como el
+tipo de problema y su descripción, sin necesidad de interpretación manual.
+
+Además, una estructura definida facilita la validación de los datos: si falta algún campo
+o tiene un formato incorrecto, el servidor puede detectarlo y responder con un mensaje de
+error adecuado. Esto hace que los sistemas sean más confiables y menos propensos a errores.
+
+También permite que diferentes aplicaciones —web, móvil, u otras plataformas— puedan
+comunicarse con el mismo servidor usando el mismo formato, lo que mejora la interoperabilidad.
+
+En el contexto de servicios públicos, recibir datos estructurados agiliza la atención a los
+ciudadanos, ya que los reportes pueden clasificarse, priorizarse y asignarse automáticamente
+a los departamentos correspondientes sin demoras innecesarias.

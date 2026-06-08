@@ -1,0 +1,15 @@
+{
+  "name": "semana6",
+  "version": "1.0.0",
+  "description": "Semana 6 - Node.js, Express, JSON y peticiones POST",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
